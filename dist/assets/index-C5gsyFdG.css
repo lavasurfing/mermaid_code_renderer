@@ -1,0 +1,1 @@
+*{box-sizing:border-box}body{font-family:Inter,system-ui,Arial;margin:0;padding:0}.app{display:flex;height:100vh}.panel{padding:16px;width:50%;overflow:auto}.editor textarea{width:100%;height:calc(100% - 120px);font-family:monospace;font-size:14px}.preview-area{border:1px solid #ddd;min-height:200px;padding:12px}.buttons{margin-top:8px}.error{color:red;margin-bottom:8px}

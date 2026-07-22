@@ -1,0 +1,72 @@
+Mermaid Flowchart Guide
+=======================
+
+What is a flowchart?
+A flowchart is a visual way to show steps, decisions, and processes. Mermaid lets you describe them with simple text and render them as diagrams.
+
+1. Basic syntax
+Use flowchart TD to create a top-down flowchart.
+
+flowchart TD
+    A[Start] --> B[Next Step]
+
+2. Nodes and labels
+You can create nodes with labels inside square brackets.
+
+flowchart TD
+    A[Start] --> B[Process]
+    B --> C[Finish]
+
+3. Decision nodes
+Use diamonds for branching logic.
+
+flowchart TD
+    A[Start] --> B{Decision?}
+    B -->|Yes| C[Action A]
+    B -->|No| D[Action B]
+
+4. Subgraphs
+Group related steps together.
+
+flowchart TD
+    subgraph Team
+        A[Design]
+        B[Build]
+    end
+    A --> B
+
+5. Styling
+Add colors and styles to make diagrams easier to read.
+
+flowchart TD
+    A[Start] --> B[Next]
+    style A fill:#e0f7fa,stroke:#0288d1,stroke-width:2px
+    style B fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
+
+6. Line labels
+You can label connections for clarity.
+
+flowchart TD
+    A -->|Approved| B[Proceed]
+    A -->|Rejected| C[Stop]
+
+7. Common tips
+- Keep labels short and clear.
+- Use consistent naming for nodes.
+- Use decision nodes for branching.
+- Style important nodes to highlight them.
+- Test regularly while editing complex diagrams.
+
+Example full flow
+flowchart TD
+    A[Start] --> B{Need review?}
+    B -->|Yes| C[Review]
+    B -->|No| D[Publish]
+    C --> E[Done]
+    D --> E
+
+8. Best practices
+- Start simple and expand gradually.
+- Use top-down layout for process flows.
+- Use left-right layout for wide diagrams if needed.
+- Keep the diagram readable on small screens.
