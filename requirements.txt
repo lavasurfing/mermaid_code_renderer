@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+alembic
+pyjwt
+python-jose
+passlib[bcrypt]
+python-dotenv
+pydantic-settings

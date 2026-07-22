@@ -1,0 +1,6 @@
+/tests/
+.env
+/venv/
+test.db
+/backend/app/__pycache__/
+backend/app/__pycache__/
